@@ -1,0 +1,1 @@
+This is the factions homepage. All information for factions is listed here.
