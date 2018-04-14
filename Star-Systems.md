@@ -1,2 +1,2 @@
 The Star Systems homepage.
-[Settaurus] (Settaurus)
+*[Settaurus] (Settaurus)
